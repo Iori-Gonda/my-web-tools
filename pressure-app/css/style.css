@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+
+    font-family: Arial, sans-serif;
+
+    color: white;
+}
+
+.app {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 350px;
+
+    padding: 32px;
+
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 24px;
+}
+
+.message {
+    font-size: 1.2rem;
+
+    min-height: 60px;
+
+    margin-bottom: 20px;
+
+    line-height: 1.6;
+}
+
+.timer {
+    margin-bottom: 24px;
+
+    color: #cfcfcf;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s,
+        opacity 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.pressure-btn {
+    background: #ff6b81;
+    color: white;
+}
+
+.study-btn {
+    background: #4cd137;
+    color: white;
+}
